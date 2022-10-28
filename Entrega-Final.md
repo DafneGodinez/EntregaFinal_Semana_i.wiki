@@ -141,6 +141,10 @@ Dentro del mismo loop, tenemos los métodos para leer los valores desde la base 
 
 ## Resultados: 
 
+## Circuito:
+
+![WhatsApp Image 2022-10-28 at 1 04 43 PM](https://user-images.githubusercontent.com/100607631/198703292-333e284e-39c6-40d2-ac2e-44a2fa008dbf.jpeg)
+
 ### Circuito físico:
 
 ![WhatsApp Image 2022-10-28 at 10 54 14 AM](https://user-images.githubusercontent.com/100607631/198680927-d6ad33b4-dd51-4630-ad4a-0c40bc278811.jpeg)
