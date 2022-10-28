@@ -23,7 +23,11 @@ Firebase:
 
 ![WhatsApp Image 2022-10-28 at 11 16 29 AM](https://user-images.githubusercontent.com/100607631/198685487-8227ef0f-2d04-44a4-9e80-b8a409f49c13.jpeg)
 
-AppInventor
+AppInventor:
+
+![WhatsApp Image 2022-10-28 at 11 17 19 AM](https://user-images.githubusercontent.com/100607631/198685750-cc70f12f-7b33-4554-a0a7-83c4e7ecfbe5.jpeg)
+
+App Emulada:
 
 ![WhatsApp Image 2022-10-28 at 11 12 37 AM](https://user-images.githubusercontent.com/100607631/198684297-7d2d61c4-2ac1-4e52-bb12-fabf36310c01.jpeg)
 
