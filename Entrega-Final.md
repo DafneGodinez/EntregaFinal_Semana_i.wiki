@@ -10,6 +10,9 @@ Integrantes:
 - Dafne Valeria Godínez Madrigal A01732907
 
 ## Objetivo:
+Se debe entregar un sistema que mida tres variables físicas diferentes en el ESP32 (temperatura, presión, luz, etc). Los valores medidos son enviados a un broker y almacenados en una base de datos en Firebase. Se puede hacer una consulta de los datos enviados al broker o a la base de datos desde la computadora (Python) o desde el celular (AppInventor).
+
+El equipo de trabajo deberá entregar un github con los programas usados y un reporte completo de las conexiones físicas y las funciones empleadas en sus códigos.
 
 ## Código 
 
